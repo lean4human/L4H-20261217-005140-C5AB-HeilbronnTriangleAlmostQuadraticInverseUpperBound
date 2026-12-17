@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005140-C5AB-HeilbronnTriangleAlmostQuadraticInverseUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8768b1e32b7462ec916c23839ee7527572f6e7c858ae05789e86f83c49956a90",
+      "source": {
+        "revision": "495b5e62f74339b05df7d9e78008089efc7efc2c",
+        "path": "README.md",
+        "sha256": "4e43bbf2a6befb3b805fe422d4a0ccfb465674906aa913cd515a113f70081c62",
+        "authors": [
+          "Ben Green"
+        ],
+        "locator": "Printed page 37, section 9, Problem 77, the sentence beginning “Given n points in the unit disc”.",
+        "prior_credit": "Ben Green asks this quantitative version of Heilbronn’s problem. The September 2026 OpenAI preprint states and gives an argument for a fixed power improvement to the unit-square lower bound. The stated result also yields a counterexample to Green’s disk bound by translation."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, is there an integer $N$ such that for every integer $n\\ge\\max\\{3,N\\}$, every set of $n$ points in the unit disk contains three distinct points forming a triangle of area at most $n^{-2+\\varepsilon}$? Equivalently, can all configurations be bounded on the scale $n^{-2+o(1)}$?",
+          "title": "Green’s almost quadratic inverse upper bound in Heilbronn’s triangle problem",
+          "value": "The target makes the threshold uniform over point sets for each positive exponent increment. A lower bound with any fixed positive power improvement would give a negative answer."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否存在整数 $N$，使得对每个整数 $n\\ge\\max\\{3,N\\}$，单位圆盘内任意 $n$ 个点中都有三个互不相同的点，它们所成三角形的面积至多为 $n^{-2+\\varepsilon}$？等价地，能否用 $n^{-2+o(1)}$ 统一控制所有点集的最小三角形面积？",
+          "title": "Heilbronn 三角形问题中 Green 的近平方反比上界",
+          "value": "目标明确要求每个正指数增量对应的点数阈值适用于所有点集。任何固定正幂的下界改进都会给出否定答案。"
+        }
+      }
+    }
+  }
 }
