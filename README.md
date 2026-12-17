@@ -1,3 +1,19 @@
+# Green’s almost quadratic inverse upper bound in Heilbronn’s triangle problem
+
+## Original statement
+
+For every real $\varepsilon>0$, is there an integer $N$ such that for every integer $n\ge\max\{3,N\}$, every set of $n$ points in the unit disk contains three distinct points forming a triangle of area at most $n^{-2+\varepsilon}$? Equivalently, can all configurations be bounded on the scale $n^{-2+o(1)}$?
+
+## Source or original work
+
+Ben Green, 100 Open Problems, page 37, Problem 77, linked from Erdős Problems 507.
+
+## Definitions and assumptions
+
+The unit disk is the closed disk $\{(x,y)\in\mathbb{R}^2:x^2+y^2\le 1\}$ of radius one. Areas are unsigned Euclidean areas. Three distinct collinear points form a triangle of area zero.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
